@@ -19,6 +19,7 @@ This file governs every update to `index.html`, whether from the weekly Friday r
   - C. Procurement Plan & Document Tracker: `1VovyhZfNPX1I7LrWEgCbV63xuonEnuErZwzGNu1J8Cw`
   - Joint Memorandum Circular v4: `1T99E0F1X84O2d4KSZ6N4nT6_6GjNAXvWIDoaOm3Tj9c`
   - Draft concept note, project launch: `1G4BjvLFnfSQAB45T9kE6-crIG0LNCNqjLhZr2M8bXhM`
+  - RP Project Cost Matrix (Excel, shared directly, outside the project folder): `1gC5mRZfSoYJFZypguJF_auyy5wWNJ6jY`
 - New shortcuts in the folders point to other files. Resolve each by searching its title and read the target.
 
 ## Steps
